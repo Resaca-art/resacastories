@@ -5,6 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resaca · Incredible Stories — True stories from the sea</title>
 <meta name="description" content="Documentaries about real sailors, ocean races, shipwrecks and survival at sea.">
+<link rel="canonical" href="https://resacastories.com/">
+<link rel="alternate" hreflang="en" href="https://resacastories.com/">
+<link rel="alternate" hreflang="es" href="https://resacastories.com/es/">
+<link rel="alternate" hreflang="fr" href="https://resacastories.com/fr/">
+<link rel="alternate" hreflang="it" href="https://resacastories.com/it/">
+<link rel="alternate" hreflang="de" href="https://resacastories.com/de/">
+<link rel="alternate" hreflang="da" href="https://resacastories.com/da/">
+<link rel="alternate" hreflang="nl" href="https://resacastories.com/nl/">
+<link rel="alternate" hreflang="nb" href="https://resacastories.com/no/">
+<link rel="alternate" hreflang="sv" href="https://resacastories.com/sv/">
+<link rel="alternate" hreflang="pt-BR" href="https://resacastories.com/pt-br/">
+<link rel="alternate" hreflang="ja" href="https://resacastories.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://resacastories.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://resacastories.com/">
+<meta property="og:title" content="Resaca · Incredible Stories — True stories from the sea">
+<meta property="og:description" content="Documentaries about real sailors, ocean races, shipwrecks and survival at sea.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://resacastories.com/">
+<meta property="og:image" content="https://resacastories.com/img/logo.png">
 <link rel="icon" href="img/logo.png">
 <style>
   @font-face { font-family: "Bebas Neue"; src: url("img/BebasNeue-Regular.ttf"); font-display: swap; }
@@ -53,9 +72,18 @@
   #notice { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10; max-width: 720px; margin: 0 auto; display: flex; gap: 14px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; font-size: 14px; color: var(--soft); }
   #notice button { background: var(--accent); color: #000; border: 0; border-radius: 4px; padding: 8px 18px; font-weight: 700; cursor: pointer; }
   @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } header img { width: 170px; height: 170px; } }
+  .langs { position: absolute; top: 10px; right: 12px; z-index: 5; font-size: 14px; }
+  .langs summary { list-style: none; cursor: pointer; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 6px 12px; }
+  .langs summary::-webkit-details-marker { display: none; }
+  .langs[open] summary, .langs summary:hover { border-color: var(--accent); }
+  .langs div { position: absolute; right: 0; margin-top: 4px; min-width: 170px; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 6px 0; max-height: 70vh; overflow: auto; }
+  .langs a { display: block; color: var(--soft); padding: 6px 16px; text-decoration: none; white-space: nowrap; }
+  .langs a:hover { color: var(--text); background: #1a1a1a; }
+  .langs a[aria-current] { color: var(--accent); font-weight: 700; }
 </style>
 </head>
 <body>
+<details class="langs"><summary aria-label="Language">🌐 English ▾</summary><div><a href="./" hreflang="en" lang="en" aria-current="page">English</a><a href="es/" hreflang="es" lang="es">Español</a><a href="fr/" hreflang="fr" lang="fr">Français</a><a href="it/" hreflang="it" lang="it">Italiano</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="da/" hreflang="da" lang="da">Dansk</a><a href="nl/" hreflang="nl" lang="nl">Nederlands</a><a href="no/" hreflang="nb" lang="nb">Norsk</a><a href="sv/" hreflang="sv" lang="sv">Svenska</a><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (BR)</a><a href="ja/" hreflang="ja" lang="ja">日本語</a><a href="ko/" hreflang="ko" lang="ko">한국어</a></div></details>
 
 <header>
   <img src="img/logo.png" alt="Resaca · Incredible Stories">
@@ -125,7 +153,7 @@
 <footer>
   <p>Contact: <a href="mailto:contact@resacastories.com">contact@resacastories.com</a></p>
   <p>Videos are played by YouTube (privacy-enhanced mode). Nothing is loaded from YouTube until you press play; from then on YouTube may store cookies or similar data on your device. <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
-  <p><a href="privacy.html">Privacy policy</a> · <a href="privacy.html#youtube-api">How we use the YouTube API</a></p>
+  <p><a href="privacy.html">Privacy policy</a></p>
   <p>© 2026 Resaca · Incredible Stories</p>
 </footer>
 
