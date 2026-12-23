@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resaca · Incredible Stories — True stories from the sea</title>
+<meta name="description" content="Documentaries about real sailors, ocean races, shipwrecks and survival at sea.">
+<link rel="icon" href="img/logo.png">
+<style>
+  @font-face { font-family: "Bebas Neue"; src: url("img/BebasNeue-Regular.ttf"); font-display: swap; }
+  :root { --bg:#000; --panel:#101010; --line:#262626; --text:#fff; --soft:#b9b9b9; --accent:#ffc700; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main, header, footer { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+  h1, h2, h3, .button { font-family: "Bebas Neue", Impact, sans-serif; font-weight: 400; letter-spacing: .02em; text-transform: uppercase; }
+  header { text-align: center; padding-top: 40px; }
+  header img { width: 210px; height: 210px; }
+  h1 { font-size: clamp(36px, 7vw, 62px); line-height: 1.05; margin-top: 20px; }
+  h1 span { color: var(--accent); }
+  header p { color: var(--soft); max-width: 620px; margin: 14px auto 26px; }
+  .button { display: inline-block; background: var(--accent); color: #000; font-size: 26px; padding: 11px 30px 8px; border-radius: 4px; text-decoration: none; }
+  section { margin-top: 64px; }
+  h2 { font-size: 36px; line-height: 1.1; border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-bottom: 20px; }
+  /* El «&» de Bebas Neue sale deforme: solo ese signo va en DIN Condensed, con un trazo fino para igualar el grosor */
+  .amp { font-family: "DIN Condensed", "DINCondensed-Bold", "Arial Narrow", sans-serif; font-weight: 700; -webkit-text-stroke: .012em currentColor; }
+  .intro { color: var(--soft); margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .card { color: inherit; text-decoration: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .card:hover, .card:focus-visible { border-color: var(--accent); }
+  .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+  .card div { padding: 12px 14px 16px; }
+  .card small { color: var(--accent); text-transform: uppercase; letter-spacing: .08em; font-size: 12px; }
+  .card h3 { font-size: 24px; line-height: 1.15; margin-top: 4px; }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details ul { margin-top: 10px; color: var(--soft); }
+  footer { margin-top: 72px; padding-top: 22px; padding-bottom: 36px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+  footer p { margin-bottom: 8px; }
+  /* Reproductor: ocupa toda la ventana y, si el navegador lo permite, la pantalla entera */
+  .thumb { position: relative; padding: 0 !important; }
+  .thumb::after { content: "▶"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 64px; height: 46px; border-radius: 10px; background: rgba(0,0,0,.72); color: var(--accent); font-size: 20px; line-height: 46px; text-align: center; padding-left: 4px; }
+  .card:hover .thumb::after, .card:focus-visible .thumb::after { background: var(--accent); color: #000; }
+  .also { display: block; margin-top: 12px; font-size: 15px; }
+  #theater { position: fixed; inset: 0; z-index: 20; background: #000; display: flex; flex-direction: column; }
+  #theater[hidden], #notice[hidden] { display: none; }
+  #theater .bar { display: flex; justify-content: flex-end; gap: 10px; padding: 8px 10px; }
+  #theater button { font: 22px "Bebas Neue", Impact, sans-serif; letter-spacing: .02em; border: 0; border-radius: 4px; padding: 7px 18px 4px; cursor: pointer; background: var(--accent); color: #000; }
+  #theater iframe { flex: 1; width: 100%; border: 0; }
+  body.playing { overflow: hidden; }
+  #notice { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10; max-width: 720px; margin: 0 auto; display: flex; gap: 14px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; font-size: 14px; color: var(--soft); }
+  #notice button { background: var(--accent); color: #000; border: 0; border-radius: 4px; padding: 8px 18px; font-weight: 700; cursor: pointer; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } header img { width: 170px; height: 170px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="img/logo.png" alt="Resaca · Incredible Stories">
+  <h1>True stories <span>from the sea</span></h1>
+  <p>Documentaries about real sailors, ocean races, shipwrecks and survival. Built from books, press and archive footage, told one story at a time.</p>
+  <a class="button" href="https://www.youtube.com/watch?v=qwBunKvbuqY&amp;list=PLEfCrlAXMorM" data-video="qwBunKvbuqY" data-list="PLEfCrlAXMorM">▶ Watch now</a>
+  <a class="also" href="https://www.youtube.com/channel/UC1Rqv0P6Nu8Ncf8drezKO7g">Subscribe on YouTube</a>
+</header>
+
+<main>
+  <section id="series">
+    <h2>Tabarly <span class="amp">&amp;</span> Colas <span style="white-space:nowrap">· 1958–1998</span></h2>
+    <p class="intro">Two sailors, a trimaran that changed ocean racing, and a sea that gave back only one. Four parts. <a href="https://www.youtube.com/playlist?list=PLEfCrlAXMorM" data-video="qwBunKvbuqY" data-list="PLEfCrlAXMorM">Watch the whole series</a>.</p>
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/watch?v=qwBunKvbuqY" data-video="qwBunKvbuqY" data-list="PLEfCrlAXMorM"><div class="thumb"><img src="img/part1.jpg" alt=""></div><div><small>Part 1</small><h3>The trimaran that changed sailing in 1968</h3></div></a>
+      <a class="card" href="https://www.youtube.com/watch?v=STFyiFBK5yo" data-video="STFyiFBK5yo" data-list="PLEfCrlAXMorM"><div class="thumb"><img src="img/part2.jpg" alt=""></div><div><small>Part 2</small><h3>On the edge at Cape Horn, 1974</h3></div></a>
+      <a class="card" href="https://www.youtube.com/watch?v=P2jBuRSUzhA" data-video="P2jBuRSUzhA" data-list="PLEfCrlAXMorM"><div class="thumb"><img src="img/part3.jpg" alt=""></div><div><small>Part 3</small><h3>Alone and without autopilot: the 1976 Transat</h3></div></a>
+      <a class="card" href="https://www.youtube.com/watch?v=NTBAgaF5M1c" data-video="NTBAgaF5M1c" data-list="PLEfCrlAXMorM"><div class="thumb"><img src="img/part4.jpg" alt=""></div><div><small>Part 4</small><h3>The sea took Colas and Tabarly: it gave back only one</h3></div></a>
+    </div>
+  </section>
+
+  <section id="shipwrecks">
+    <h2>Shipwrecks <span class="amp">&amp;</span> survival</h2>
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/watch?v=Lcg8THrLNeI" data-video="Lcg8THrLNeI" data-list="PLCFjhvKjGkP8"><div class="thumb"><img src="img/prb.jpg" alt=""></div><div><small>Vendée Globe 2020</small><h3>“I’m sinking, this is no joke”: the wreck of PRB</h3></div></a>
+      <a class="card" href="https://www.youtube.com/watch?v=L3r_aDdKazU" data-video="L3r_aDdKazU" data-list="PLCFjhvKjGkP8"><div class="thumb"><img src="img/lecam.jpg" alt=""></div><div><small>Cape Horn</small><h3>19 hours on a capsized hull at 5 °C: the rescue of Jean Le Cam</h3></div></a>
+    </div>
+    <p class="intro" style="margin-top:14px"><a href="https://www.youtube.com/playlist?list=PLCFjhvKjGkP8" data-video="L3r_aDdKazU" data-list="PLCFjhvKjGkP8">Play all</a></p>
+  </section>
+
+  <section id="sources">
+    <h2>Sources</h2>
+    <p class="intro">Our videos combine real archive footage with AI reconstructions, which are labelled on screen.</p>
+    <details>
+      <summary>Part 2 · Cape Horn, 1974</summary>
+      <ul>
+        <li>Alain Colas, <em>Around the World Alone</em> (Barron’s, 1978), English edition of <em>Cap Horn pour un homme seul</em>.</li>
+        <li>Éric Tabarly, <em>Le tour du monde de Pen Duick VI</em> (Éditions du Pen Duick, 1974).</li>
+        <li>Éric Tabarly, <em>Mémoires du large</em> (Éditions de Fallois, 1997).</li>
+        <li><em>Alain Colas, l’histoire d’une légende</em> (Thalassa, France 3 / INA).</li>
+        <li>Archive of the Institut national de l’audiovisuel (INA).</li>
+        <li>Photographs: Pen Duick VI, Association Éric Tabarly; Michel Briand and Gvdmoort (CC BY-SA 3.0, Wikimedia Commons), converted to black and white; HMS Endurance, US Navy (public domain).</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Part 3 · The 1976 Transat</summary>
+      <ul>
+        <li>Lloyd Foster, <em>OSTAR: The Full Story of the Observer Single-handed Transatlantic Race</em> (Haynes/Foulis, 1989).</li>
+        <li>Éric Tabarly, <em>Du tour du monde à la Transat</em> (Éditions du Pen Duick, 1976).</li>
+        <li>Éric Tabarly, <em>Mémoires du large</em> (Éditions de Fallois, 1997).</li>
+        <li>Benoît Heimermann, <em>Tabarly</em> (Le Livre de Poche).</li>
+        <li>Institut national de l’audiovisuel (INA) and AP Archive.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Part 4 · 1978 and 1998</summary>
+      <ul>
+        <li><em>Le Monde</em>, issues of November and December 1978 and June 1998 (online archive).</li>
+        <li>Benoît Heimermann, <em>Tabarly</em>.</li>
+        <li>Larousse, <em>Journal de l’année</em>.</li>
+        <li>France 2 news bulletin of 13 June 1998 and archive of the Institut national de l’audiovisuel (INA).</li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <p>Contact: <a href="mailto:contact@resacastories.com">contact@resacastories.com</a></p>
+  <p>Videos are played by YouTube (privacy-enhanced mode). Nothing is loaded from YouTube until you press play; from then on YouTube may store cookies or similar data on your device. <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
+  <p><a href="privacy.html">Privacy policy</a> · <a href="privacy.html#youtube-api">How we use the YouTube API</a></p>
+  <p>© 2026 Resaca · Incredible Stories</p>
+</footer>
+
+<div id="notice" hidden>
+  <span>Videos are played by YouTube. When you press play, YouTube may store cookies or similar data. <a href="privacy.html">Privacy policy</a></span>
+  <button type="button">OK</button>
+</div>
+
+<div id="theater" hidden role="dialog" aria-modal="true" aria-label="Video player">
+  <div class="bar">
+    <button type="button" id="full">⛶ Full screen</button>
+    <button type="button" id="close">Close ✕</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var theater = document.getElementById('theater'), notice = document.getElementById('notice'), opener = null;
+  var enter = theater.requestFullscreen || theater.webkitRequestFullscreen;
+  if (!enter) document.getElementById('full').hidden = true;   // iPhone: no admite pantalla completa desde la web
+
+  function isFull() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function leaveFull() { if (isFull()) (document.exitFullscreen || document.webkitExitFullscreen).call(document); }
+  function label() { document.getElementById('full').textContent = isFull() ? 'Exit full screen' : '⛶ Full screen'; }
+  document.addEventListener('fullscreenchange', label);
+  document.addEventListener('webkitfullscreenchange', label);
+
+  function goFull() {
+    if (!enter) return;
+    var p = enter.call(theater);
+    if (p && p.catch) p.catch(function () {});                // si el navegador la niega, queda a ventana completa
+  }
+  function play(link) {
+    var frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.video +
+      '?list=' + link.dataset.list + '&autoplay=1&rel=0' + (enter ? '&fs=0' : '');       // sin «hl»: no imponer idioma, que lo elija YouTube según el espectador
+    frame.title = 'YouTube video player';
+    // Una sola forma de entrar y salir: nuestro botón. Las flechas de YouTube abrían una segunda pantalla
+    // completa sin salida. Solo se dejan donde la web no puede hacerlo ella (iPhone).
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture' + (enter ? '' : '; fullscreen');
+    frame.allowFullscreen = !enter;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    theater.appendChild(frame);
+    theater.hidden = false;
+    document.body.classList.add('playing');
+    opener = link;
+    goFull();                                                  // tiene que ir dentro del propio clic
+  }
+  function close() {
+    leaveFull();
+    var frame = theater.querySelector('iframe');
+    if (frame) frame.remove();                                 // detiene la reproducción
+    theater.hidden = true;
+    document.body.classList.remove('playing');
+    if (opener) opener.focus();
+  }
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[data-video]');
+    if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    play(link);
+  });
+  document.getElementById('full').addEventListener('click', function () { if (isFull()) leaveFull(); else goFull(); });
+  document.getElementById('close').addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !theater.hidden) close(); });
+
+  try { notice.hidden = localStorage.getItem('notice') === 'ok'; } catch (e) { notice.hidden = false; }
+  notice.querySelector('button').addEventListener('click', function () {
+    notice.hidden = true;
+    try { localStorage.setItem('notice', 'ok'); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>
